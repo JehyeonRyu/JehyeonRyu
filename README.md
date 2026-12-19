@@ -1,5 +1,3 @@
-### Jehyeon Ryu
-
 Chemical and Biomolecular Engineering, SeoulTech · Seoul, Korea
 
 Minor in Semiconductor Convergence Engineering · Aspiring semiconductor process engineer
