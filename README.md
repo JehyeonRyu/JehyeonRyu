@@ -20,6 +20,7 @@ Modeling electrochemical and chemical process systems — from governing equatio
 - [ipa-water-cyclohexane-study](https://github.com/JehyeonRyu/ipa-water-cyclohexane-study) — heterogeneous azeotropic distillation
 - [separation-process-review](https://github.com/JehyeonRyu/separation-process-review) — chapter-by-chapter review notes on separation processes (Korean)
 - [fluid-mechanics-notes](https://github.com/JehyeonRyu/fluid-mechanics-notes) — fluid mechanics review notes and transport phenomena prep (Korean)
+- [electrochemical-engineering-notes](https://github.com/JehyeonRyu/electrochemical-engineering-notes) — electrochemical engineering review notes (Korean)
 - [P2](https://github.com/JehyeonRyu/P2) — scientific computing exercises
 
 **Tools** — Python (NumPy, SciPy, SymPy, PyTorch) · FEniCSx · MATLAB/Simulink · Git
