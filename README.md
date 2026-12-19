@@ -19,5 +19,3 @@ Modeling electrochemical and chemical process systems — from governing equatio
 - [P2](https://github.com/JehyeonRyu/P2) — scientific computing exercises
 
 **Tools** — Python (NumPy, SciPy, SymPy, PyTorch) · FEniCSx · MATLAB/Simulink · Git
-
-[LinkedIn](https://www.linkedin.com/in/%EC%A0%9C%ED%98%84-%EC%9C%A0-504540389/) · [Instagram](https://www.instagram.com/ryujehyeon_/)
