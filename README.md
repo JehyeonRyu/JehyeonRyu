@@ -12,9 +12,9 @@ Modeling electrochemical and chemical process systems — from governing equatio
 - Process systems: azeotropic distillation, multivariable control
 
 **Selected Work**
+- [ato-mps-surface-modification](https://github.com/JehyeonRyu/ato-mps-surface-modification) — silane surface modification of ATO nanoparticles
 - [PEMFC_GDL_](https://github.com/JehyeonRyu/PEMFC_GDL_) — water transport in PEMFC gas diffusion layers
 - [ChemFrontier](https://github.com/GanghyunShin02/ChemFrontier) — digital twin for PEMFC flooding (team)
-- [ato-mps-surface-modification](https://github.com/JehyeonRyu/ato-mps-surface-modification) — silane surface modification of ATO nanoparticles
 - [process-control-drug-infusion](https://github.com/JehyeonRyu/process-control-drug-infusion) — multivariable PI control
 - Course notes (Korean) — [separation processes](https://github.com/JehyeonRyu/separation-process-review) · [fluid mechanics](https://github.com/JehyeonRyu/fluid-mechanics-notes) · [electrochemical engineering](https://github.com/JehyeonRyu/electrochemical-engineering-notes)
 - [P2](https://github.com/JehyeonRyu/P2) — scientific computing exercises
