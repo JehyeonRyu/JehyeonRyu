@@ -12,13 +12,11 @@ Modeling electrochemical and chemical process systems — from governing equatio
 - Process systems: azeotropic distillation, multivariable control
 
 **Selected Work**
-- [ato-mps-surface-modification](https://github.com/JehyeonRyu/ato-mps-surface-modification) — silane (MPS) surface modification of ATO nanoparticles: lab notes and literature review (Korean)
-- [PEMFC_GDL_](https://github.com/JehyeonRyu/PEMFC_GDL_) — capillary water transport and mass conservation in PEMFC gas diffusion layers
-- [ChemFrontier](https://github.com/GanghyunShin02/ChemFrontier) — physics-guided digital twin for PEMFC flooding diagnosis (team)
-- [process-control-drug-infusion](https://github.com/JehyeonRyu/process-control-drug-infusion) — multivariable PI control of a drug infusion system
-- [separation-process-review](https://github.com/JehyeonRyu/separation-process-review) — chapter-by-chapter review notes on separation processes, including a heterogeneous azeotropic distillation team project (Korean)
-- [fluid-mechanics-notes](https://github.com/JehyeonRyu/fluid-mechanics-notes) — fluid mechanics review notes and transport phenomena prep (Korean)
-- [electrochemical-engineering-notes](https://github.com/JehyeonRyu/electrochemical-engineering-notes) — electrochemical engineering review notes (Korean)
+- [PEMFC_GDL_](https://github.com/JehyeonRyu/PEMFC_GDL_) — water transport in PEMFC gas diffusion layers
+- [ChemFrontier](https://github.com/GanghyunShin02/ChemFrontier) — digital twin for PEMFC flooding (team)
+- [ato-mps-surface-modification](https://github.com/JehyeonRyu/ato-mps-surface-modification) — silane surface modification of ATO nanoparticles
+- [process-control-drug-infusion](https://github.com/JehyeonRyu/process-control-drug-infusion) — multivariable PI control
+- Course notes (Korean) — [separation processes](https://github.com/JehyeonRyu/separation-process-review) · [fluid mechanics](https://github.com/JehyeonRyu/fluid-mechanics-notes) · [electrochemical engineering](https://github.com/JehyeonRyu/electrochemical-engineering-notes)
 - [P2](https://github.com/JehyeonRyu/P2) — scientific computing exercises
 
 **Tools** — Python (NumPy, SciPy, SymPy, PyTorch) · FEniCSx · MATLAB/Simulink · Git
