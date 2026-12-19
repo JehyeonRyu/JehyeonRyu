@@ -16,8 +16,7 @@ Modeling electrochemical and chemical process systems — from governing equatio
 - [PEMFC_GDL_](https://github.com/JehyeonRyu/PEMFC_GDL_) — capillary water transport and mass conservation in PEMFC gas diffusion layers
 - [ChemFrontier](https://github.com/GanghyunShin02/ChemFrontier) — physics-guided digital twin for PEMFC flooding diagnosis (team)
 - [process-control-drug-infusion](https://github.com/JehyeonRyu/process-control-drug-infusion) — multivariable PI control of a drug infusion system
-- [ipa-water-cyclohexane-study](https://github.com/JehyeonRyu/ipa-water-cyclohexane-study) — heterogeneous azeotropic distillation
-- [separation-process-review](https://github.com/JehyeonRyu/separation-process-review) — chapter-by-chapter review notes on separation processes (Korean)
+- [separation-process-review](https://github.com/JehyeonRyu/separation-process-review) — chapter-by-chapter review notes on separation processes, including a heterogeneous azeotropic distillation team project (Korean)
 - [fluid-mechanics-notes](https://github.com/JehyeonRyu/fluid-mechanics-notes) — fluid mechanics review notes and transport phenomena prep (Korean)
 - [electrochemical-engineering-notes](https://github.com/JehyeonRyu/electrochemical-engineering-notes) — electrochemical engineering review notes (Korean)
 - [P2](https://github.com/JehyeonRyu/P2) — scientific computing exercises
