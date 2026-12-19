@@ -16,6 +16,7 @@ Modeling electrochemical and chemical process systems — from governing equatio
 - [ChemFrontier](https://github.com/GanghyunShin02/ChemFrontier) — physics-guided digital twin for PEMFC flooding diagnosis (team)
 - [process-control-drug-infusion](https://github.com/JehyeonRyu/process-control-drug-infusion) — multivariable PI control of a drug infusion system
 - [ipa-water-cyclohexane-study](https://github.com/JehyeonRyu/ipa-water-cyclohexane-study) — heterogeneous azeotropic distillation
+- [separation-process-review](https://github.com/JehyeonRyu/separation-process-review) — chapter-by-chapter review notes on separation processes (Korean)
 - [P2](https://github.com/JehyeonRyu/P2) — scientific computing exercises
 
 **Tools** — Python (NumPy, SciPy, SymPy, PyTorch) · FEniCSx · MATLAB/Simulink · Git
