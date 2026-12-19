@@ -4,6 +4,10 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=4FC3F7&center=true&vCenter=true&width=640&lines=Transport+phenomena%2C+written+in+code.;PEM+fuel+cells+%C2%B7+GDL+flooding+%C2%B7+bifurcation;FEniCSx+%2B+PyTorch+%E2%86%92+physics-guided+digital+twins;From+governing+equations+to+working+models." />
 
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/%EC%A0%9C%ED%98%84-%EC%9C%A0-504540389/"><img src="https://img.shields.io/badge/LinkedIn-0f2027?style=for-the-badge&logo=linkedin&logoColor=4FC3F7"/></a>
+
 </div>
 
 <br/>
