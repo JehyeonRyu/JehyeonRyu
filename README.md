@@ -19,4 +19,14 @@ Modeling electrochemical and chemical process systems — from governing equatio
 - Course notes (Korean) — [separation processes](https://github.com/JehyeonRyu/separation-process-review) · [fluid mechanics](https://github.com/JehyeonRyu/fluid-mechanics-notes) · [electrochemical engineering](https://github.com/JehyeonRyu/electrochemical-engineering-notes)
 - [P2](https://github.com/JehyeonRyu/P2) — scientific computing exercises
 
-**Tools** — Python (NumPy, SciPy, SymPy, PyTorch) · FEniCSx · MATLAB/Simulink · Git
+**Tools**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
+<img src="https://img.shields.io/badge/SymPy-3B5526?style=for-the-badge&logo=sympy&logoColor=white" alt="SymPy"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/FEniCSx-1F4E79?style=for-the-badge" alt="FEniCSx"/>
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge" alt="MATLAB"/>
+<img src="https://img.shields.io/badge/Simulink-E16737?style=for-the-badge" alt="Simulink"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
