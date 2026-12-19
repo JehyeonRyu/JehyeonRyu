@@ -1,6 +1,8 @@
 ### Jehyeon Ryu
 
-Chemical Engineering, Seoultech · Seoul, Korea
+Chemical and Biomolecular Engineering, Seoultech · Seoul, Korea
+
+Undergraduate Researcher, [Energy & Semiconductor Composite Lab](https://sites.google.com/view/kooslaborotory) (Prof. Hyung-Jun Koo)
 
 Modeling electrochemical and chemical process systems — from governing equations to working code.
 
