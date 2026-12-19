@@ -7,6 +7,7 @@
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/%EC%A0%9C%ED%98%84-%EC%9C%A0-504540389/"><img src="https://img.shields.io/badge/LinkedIn-0f2027?style=for-the-badge&logo=linkedin&logoColor=4FC3F7"/></a>
+<a href="https://www.instagram.com/ryujehyeon_/"><img src="https://img.shields.io/badge/Instagram-0f2027?style=for-the-badge&logo=instagram&logoColor=4FC3F7"/></a>
 
 </div>
 
