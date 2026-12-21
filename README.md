@@ -13,6 +13,7 @@ Modeling electrochemical and chemical process systems — from governing equatio
 
 **Selected Work**
 - [ato-mps-surface-modification](https://github.com/JehyeonRyu/ato-mps-surface-modification) — silane surface modification of ATO nanoparticles
+- [gallium-liquid-metal-review](https://github.com/JehyeonRyu/gallium-liquid-metal-review) — study notes on a review of gallium-based liquid metal interfaces: oxide skin and wetting (Korean)
 - [PEMFC_GDL_](https://github.com/JehyeonRyu/PEMFC_GDL_) — water transport in PEMFC gas diffusion layers
 - [ChemFrontier](https://github.com/GanghyunShin02/ChemFrontier) — digital twin for PEMFC flooding (team)
 - [process-control-drug-infusion](https://github.com/JehyeonRyu/process-control-drug-infusion) — multivariable PI control
